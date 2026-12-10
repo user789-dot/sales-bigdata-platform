@@ -88,8 +88,11 @@ services:
     environment:
       - SPARK_MODE=master
     ports:
-      - "8088:8080" # <-- Interface Web sur 8088 (évite les conflits)
+      - "8088:8080"
       - "7077:7077"
+    volumes:
+      - ./data:/app/data
+      - ./bigdata:/app/bigdata
     networks:
       - bigdata_net
     deploy:
@@ -108,6 +111,9 @@ services:
       - SPARK_WORKER_CORES=2
     depends_on:
       - spark-master
+    volumes:
+      - ./data:/app/data
+      - ./bigdata:/app/bigdata
     networks:
       - bigdata_net
     deploy:
