@@ -1,0 +1,28 @@
+# Données générées (volumineuses)
+data/
+*.csv
+anomalies_manifest.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Env
+.env
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Docker volumes
+*.pid
